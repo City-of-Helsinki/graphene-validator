@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphene-validator"
+version = "1.0.0"
+description = "An input validation library for Graphene"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Marco Chiappetta" },
+    { name = "City of Helsinki" },
+]
+dependencies = ["graphene<3"]
+
+[project.urls]
+Homepage = "https://github.com/City-of-Helsinki/graphene-validator"
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov"]
